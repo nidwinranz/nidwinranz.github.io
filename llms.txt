@@ -1,0 +1,25 @@
+# XtronDev
+
+> XtronDev is an AI and software studio in Batticaloa, Sri Lanka, founded by Nidwin Ranz. It builds AI chatbots, WhatsApp automation, websites, custom POS systems and 3D/AI video for small and growing businesses in Sri Lanka and worldwide. Tagline: Build. Rank. Grow.
+
+## Services
+- AI chatbots and agents (English, Tamil, Sinhala; website, WhatsApp, Instagram)
+- WhatsApp and n8n automation (orders, bookings, reminders, follow-ups)
+- Websites and web apps (React, Next.js, Node.js)
+- Custom POS systems for shops, restaurants and salons
+- SEO, local SEO and AI-search visibility
+- 3D animation, motion graphics and AI video
+
+## Contact
+- WhatsApp / phone: +94 70 271 8094 (https://wa.me/94702718094), answered 24/7
+- Email: xtrondev63@gmail.com
+- Location: Batticaloa, Eastern Province, Sri Lanka (serves worldwide)
+
+## Official profiles
+- Website: https://nidwinranz.github.io/
+- Instagram: https://www.instagram.com/xtrondev/
+- Facebook: https://www.facebook.com/xtrondev
+- LinkedIn: https://www.linkedin.com/company/xtrondev/
+- X: https://x.com/buildwithxtron
+- Threads: https://www.threads.com/@xtrondev
+- GitHub: https://github.com/nidwinranz
